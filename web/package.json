@@ -4,13 +4,13 @@
   "version": "0.0.0",
   "type": "module",
   "dependencies": {
+    "csstype": "^3.1.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "semantic-ui-react": "^2.1.5",
-    "csstype": "^3.1.0"
+    "semantic-ui-react": "^2.1.5"
   },
   "devDependencies": {
-    "vite": "^7.1.14"
+    "vite": "^7.3.8"
   },
   "overrides": {
     "semantic-ui-react": {
